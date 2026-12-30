@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#6d0f20"/>
+  <circle cx="256" cy="256" r="190" fill="#fff1cf" stroke="#ffc421" stroke-width="22" stroke-dasharray="2 33" stroke-linecap="round"/>
+  <circle cx="256" cy="256" r="160" fill="#f28c28"/>
+  <text x="256" y="245" font-size="80" text-anchor="middle" fill="#fff">श्री</text>
+  <text x="256" y="335" font-size="72" text-anchor="middle" fill="#fff">सीताराम</text>
+</svg>
